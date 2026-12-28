@@ -1,0 +1,315 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #222222;
+  overflow-x: hidden;
+}
+
+/* Main Container with Purple Gradient on Right */
+#main-container {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(120deg, #ffffff 35%, #b37df8 65%, #7b2ff7 100%);
+  padding: 25px 60px;
+}
+
+/* Navigation Bar */
+#navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  margin-bottom: 50px;
+}
+
+#logo {
+  display: flex;
+  align-items: center;
+}
+
+#logo-icon {
+  font-size: 28px;
+  color: #8a2be2;
+  margin-right: 8px;
+}
+
+#logo-text {
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #222222;
+}
+
+#nav-links {
+  list-style: none;
+  display: flex;
+}
+
+#nav-links li {
+  margin: 0 18px;
+}
+
+#nav-links a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+#nav-links a:hover {
+  text-decoration: underline;
+}
+
+#download-btn {
+  text-decoration: none;
+  background-color: #ffffff;
+  color: #222222;
+  padding: 12px 26px;
+  border-radius: 25px;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+#download-btn:hover {
+  background-color: #f2f2f2;
+}
+
+/* Hero Section */
+#hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 30px;
+}
+
+/* Left Side */
+#hero-left {
+  width: 42%;
+  padding-right: 20px;
+}
+
+#hero-title {
+  font-size: 46px;
+  font-weight: bold;
+  line-height: 1.2;
+  color: #222222;
+  margin-bottom: 20px;
+}
+
+#hero-subtitle {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #888888;
+  margin-bottom: 35px;
+}
+
+#video-row {
+  display: flex;
+  align-items: center;
+}
+
+#play-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff5e7e, #ff7eb3);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 18px;
+  margin-right: 15px;
+  box-shadow: 0 8px 20px rgba(255, 94, 126, 0.4);
+}
+
+#video-text {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #222222;
+}
+
+/* Right Side Phone Mockups */
+#hero-right {
+  width: 55%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#phones-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  width: 480px;
+  transform: rotate(-35deg);
+  margin-top: 20px;
+}
+
+.phone-card {
+  width: 210px;
+  background-color: #ffffff;
+  border-radius: 24px;
+  margin: 12px;
+  padding: 12px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  border: 4px solid #f4f4f8;
+}
+
+.phone-header {
+  background: linear-gradient(135deg, #8a2be2, #6a11cb);
+  color: #ffffff;
+  padding: 14px 12px;
+  border-radius: 14px;
+  margin-bottom: 10px;
+}
+
+.phone-header h3 {
+  font-size: 15px;
+  margin-bottom: 3px;
+}
+
+.phone-header p {
+  font-size: 10px;
+  color: #e0d4fc;
+}
+
+.phone-body {
+  padding: 4px 0;
+}
+
+/* Doctor List Items */
+.doctor-item {
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  margin-bottom: 6px;
+  border-radius: 10px;
+  background-color: #f9f9fc;
+}
+
+.active-doc {
+  background-color: #8a2be2;
+  color: #ffffff;
+}
+
+.doc-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: #d6c4f7;
+  margin-right: 10px;
+}
+
+.doc-info strong {
+  display: block;
+  font-size: 11px;
+}
+
+.doc-info span {
+  font-size: 9px;
+  color: #888888;
+}
+
+.active-doc .doc-info span {
+  color: #e0d4fc;
+}
+
+/* Welcome Menu Grid */
+.menu-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.menu-box {
+  width: 48%;
+  background-color: #f9f9fc;
+  border-radius: 10px;
+  padding: 12px 6px;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.menu-dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  margin: 0 auto 6px auto;
+}
+
+.red-dot { background-color: #ff4d4d; }
+.green-dot { background-color: #2ecc71; }
+.teal-dot { background-color: #1abc9c; }
+.blue-dot { background-color: #3498db; }
+
+.menu-box span {
+  font-size: 10px;
+  font-weight: bold;
+  color: #333333;
+}
+
+/* Profile Card */
+.profile-top {
+  text-align: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #eeeeee;
+  margin-bottom: 10px;
+}
+
+.profile-pic {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #d6c4f7;
+  margin: 0 auto 8px auto;
+}
+
+.profile-top h4 {
+  font-size: 13px;
+  margin-bottom: 2px;
+}
+
+.profile-top p {
+  font-size: 10px;
+  color: #888888;
+  margin-bottom: 8px;
+}
+
+.book-btn {
+  background-color: #8a2be2;
+  color: #ffffff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-size: 9px;
+  cursor: pointer;
+}
+
+.profile-stats {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  padding: 6px 0;
+}
+
+.stat-box strong {
+  display: block;
+  font-size: 12px;
+  color: #8a2be2;
+}
+
+.stat-box span {
+  font-size: 9px;
+  color: #888888;
+}

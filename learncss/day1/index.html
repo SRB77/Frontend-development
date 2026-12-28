@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- Internal CSS -->
+    <style>
+        h1 {
+            color: red;
+            background-color: black;
+        }
+
+        pre {
+            font-size: large;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="firsthald">
+        <!-- Inline CSS -->
+        <h1 style="color: blueviolet; background-color: yellow">
+            Hii this is Day 1 of CSS
+        </h1>
+        <p style="background-color: yellow; color: rgb(77, 77, 241)">
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Iure rerum
+            natus accusantium a veniam corrupti id
+            <i style="color: red; font-size: xx-large; font-weight: bolder">facilis</i>
+            veritatis inventore, beatae laudantium blanditiis quaerat. Aspernatur
+            possimus ut provident aliquam, rerum nobis.
+        </p>
+
+        <hr />
+        <h1>Very important Concept</h1>
+        <pre>
+        The exact precedence order (highest to lowest):
+        <hr>
+        1.Inline CSS highest Priority always wins over internal and external CSS 
+
+        2.Internal and External CSS Eqal Priority . Whichever is writtenn last in your HTMl wins .
+
+        3.Exception: !important overrides normal precedence, and more specific selectors like #id beat .class or p. 
+      </pre>
+    </div>
+    <hr>
+    <div class="secondhalf">
+        <h1>This is going to be Second half </h1>
+        <p class="font-learn">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ad tenetur, exercitationem cupiditate veritatis modi dolor beatae ipsum quos ut ea maiores libero perferendis sequi corporis! Doloremque ex fuga veritatis voluptatibus.</p>
+        <p class="learnText">Lorem ipsum dolor sit.</p>
+    </div>
+</body>
+
+</html>

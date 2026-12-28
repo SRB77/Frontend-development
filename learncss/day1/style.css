@@ -1,0 +1,48 @@
+/* Element or tag selector */
+body {
+  background-color: rgb(63, 62, 62);
+}
+h1 {
+  color: rgb(233, 9, 9);
+}
+
+/* Universal Selector */
+* {
+  color: whitesmoke;
+}
+
+/* Class(.) and ID(#) selector  */
+.classHello {
+  color: aquamarine;
+}
+#helloid {
+  color: antiquewhite;
+}
+
+/* Let's work on it  */
+.font-learn {
+  font-family: "Helvetica Now Display";
+  font-weight: bold;
+  font-style: italic;
+  line-height: 1;
+  /* letter-spacing: 20px; */
+  /* word-spacing: 20px; */
+
+  /* Now we are going to learn text */
+
+  /* text-align: center; Right , left */
+  /* text-transform: capitalize; */
+  /* text-transform:uppercase; */
+  /* text-transform: lowercase; */
+}
+
+/* Text decoration and Shadow learn */
+
+.learnText {
+  /* text-decoration: underline dotted red 10px; */
+  /* text-decoration: line-through solid rgb(154, 6, 6) 2px; */
+
+  text-shadow:
+    3px -3px 10px rgb(228, 75, 75),
+    5px 5px 5px rgb(64, 122, 208);
+}
